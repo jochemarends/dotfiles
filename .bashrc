@@ -19,7 +19,7 @@ eval "$(zoxide init bash)"
 
 source /usr/share/git/completion/git-completion.bash
 
-. "$HOME/.cargo/env"
+# . "$HOME/.cargo/env"
 
 export PATH="/home/jochem/.local/share/solana/install/active_release/bin:$PATH"
 
@@ -32,3 +32,7 @@ tbqn() {
         setxkbmap -layout us,bqn -option grp:switch -option grp:lswitch
     fi
 }
+
+export ANDROID_HOME=$HOME/Android/Sdk
+export PATH=$PATH:$ANDROID_HOME/emulator
+export PATH=$PATH:$ANDROID_HOME/platform-tools

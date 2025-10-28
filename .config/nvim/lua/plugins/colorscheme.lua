@@ -7,4 +7,5 @@ return {
         end,
     },
     { "https://github.com/davidosomething/vim-colors-meh" },
+    { "https://github.com/sainnhe/everforest" },
 }
